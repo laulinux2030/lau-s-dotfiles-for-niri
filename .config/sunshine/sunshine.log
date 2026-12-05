@@ -1,88 +1,188 @@
-[2026-11-20 00:35:42.877]: Info: Sunshine version: 2026.516.143833 commit: 14ffa6fdaa53f7b51512be2b3d24f3939695403c
-[2026-11-20 00:35:42.877]: Info: Package Publisher: LizardByte
-[2026-11-20 00:35:42.877]: Info: Publisher Website: https://app.lizardbyte.dev
-[2026-11-20 00:35:42.877]: Info: Get support: https://app.lizardbyte.dev/support
-[2026-11-20 00:35:42.877]: Info: config: 'output_name' = Virtual-1
-[2026-11-20 00:35:42.977]: Error: Failed to create session: 
-[2026-11-20 00:35:42.979]: Info: [wayland] Found display [wayland-1]
-[2026-11-20 00:35:42.979]: Info: [wayland] Found interface: zxdg_output_manager_v1(9) version 3
-[2026-11-20 00:35:42.979]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(32) version 3
-[2026-11-20 00:35:42.979]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(45) version 5
-[2026-11-20 00:35:42.979]: Info: [wayland] Found interface: wl_output(47) version 4
-[2026-11-20 00:35:42.979]: Info: [wayland] Resolution: 2560x1440
-[2026-11-20 00:35:42.979]: Info: [wayland] Offset: 0x0
-[2026-11-20 00:35:42.979]: Info: [wayland] Logical size: 2048x1152
-[2026-11-20 00:35:42.979]: Info: [wayland] Name: DP-3
-[2026-11-20 00:35:42.979]: Info: [wayland] Found monitor: Acer Technologies - ED273U P - DP-3
-[2026-11-20 00:35:42.979]: Info: [wlgrab] -------- Start of Wayland monitor list --------
-[2026-11-20 00:35:42.979]: Info: [wlgrab] Monitor 0 is DP-3: Acer Technologies - ED273U P - DP-3
-[2026-11-20 00:35:42.979]: Info: [wlgrab] --------- End of Wayland monitor list ---------
-[2026-11-20 00:35:43.011]: Info: // Testing for available encoders, this may generate errors. You can safely ignore those errors. //
-[2026-11-20 00:35:43.011]: Info: Trying encoder [nvenc]
-[2026-11-20 00:35:43.011]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
-[2026-11-20 00:35:43.011]: Info: Screencasting with Wayland's protocol
-[2026-11-20 00:35:43.011]: Info: [wlgrab] Requested frame rate [60/1, approx. 60 fps]
-[2026-11-20 00:35:43.011]: Info: [wayland] Found display [wayland-1]
-[2026-11-20 00:35:43.012]: Info: [wayland] Found interface: zxdg_output_manager_v1(9) version 3
-[2026-11-20 00:35:43.012]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(32) version 3
-[2026-11-20 00:35:43.012]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(45) version 5
-[2026-11-20 00:35:43.012]: Info: [wayland] Found interface: wl_output(47) version 4
-[2026-11-20 00:35:43.012]: Info: [wayland] Resolution: 2560x1440
-[2026-11-20 00:35:43.012]: Info: [wayland] Offset: 0x0
-[2026-11-20 00:35:43.012]: Info: [wayland] Logical size: 2048x1152
-[2026-11-20 00:35:43.012]: Info: [wayland] Name: DP-3
-[2026-11-20 00:35:43.012]: Info: [wayland] Found monitor: Acer Technologies - ED273U P - DP-3
-[2026-11-20 00:35:43.012]: Info: [wlgrab] Selected monitor [Acer Technologies - ED273U P - DP-3] for streaming
-[2026-11-20 00:35:43.012]: Info: Creating encoder [h264_nvenc]
-[2026-11-20 00:35:43.012]: Info: Color coding: SDR (Rec. 601)
-[2026-11-20 00:35:43.012]: Info: Color depth: 8-bit
-[2026-11-20 00:35:43.012]: Info: Color range: JPEG
-[2026-11-20 00:35:43.029]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
-[2026-11-20 00:35:43.203]: Info: Streaming bitrate is 1000000
-[2026-11-20 00:35:43.380]: Info: Creating encoder [hevc_nvenc]
-[2026-11-20 00:35:43.380]: Info: Color coding: SDR (Rec. 601)
-[2026-11-20 00:35:43.380]: Info: Color depth: 8-bit
-[2026-11-20 00:35:43.380]: Info: Color range: JPEG
-[2026-11-20 00:35:43.381]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
-[2026-11-20 00:35:43.384]: Info: Streaming bitrate is 1000000
-[2026-11-20 00:35:43.425]: Info: Creating encoder [av1_nvenc]
-[2026-11-20 00:35:43.425]: Info: Color coding: SDR (Rec. 601)
-[2026-11-20 00:35:43.425]: Info: Color depth: 8-bit
-[2026-11-20 00:35:43.425]: Info: Color range: JPEG
-[2026-11-20 00:35:43.426]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
-[2026-11-20 00:35:43.428]: Info: Streaming bitrate is 1000000
-[2026-11-20 00:35:43.434]: Warning: [av1_nvenc @ 0x613d021e4bc0] Codec not supported
-[2026-11-20 00:35:43.434]: Error: [av1_nvenc @ 0x613d021e4bc0] Provided device doesn't support required NVENC features
-[2026-11-20 00:35:43.437]: Error: Could not open codec [av1_nvenc]: Function not implemented
-[2026-11-20 00:35:43.438]: Info: Screencasting with Wayland's protocol
-[2026-11-20 00:35:43.438]: Info: [wlgrab] Requested frame rate [60/1, approx. 60 fps]
-[2026-11-20 00:35:43.438]: Info: [wayland] Found display [wayland-1]
-[2026-11-20 00:35:43.438]: Info: [wayland] Found interface: zxdg_output_manager_v1(9) version 3
-[2026-11-20 00:35:43.438]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(32) version 3
-[2026-11-20 00:35:43.438]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(45) version 5
-[2026-11-20 00:35:43.438]: Info: [wayland] Found interface: wl_output(47) version 4
-[2026-11-20 00:35:43.438]: Info: [wayland] Resolution: 2560x1440
-[2026-11-20 00:35:43.438]: Info: [wayland] Offset: 0x0
-[2026-11-20 00:35:43.438]: Info: [wayland] Logical size: 2048x1152
-[2026-11-20 00:35:43.438]: Info: [wayland] Name: DP-3
-[2026-11-20 00:35:43.438]: Info: [wayland] Found monitor: Acer Technologies - ED273U P - DP-3
-[2026-11-20 00:35:43.438]: Info: [wlgrab] Selected monitor [Acer Technologies - ED273U P - DP-3] for streaming
-[2026-11-20 00:35:43.438]: Info: Creating encoder [hevc_nvenc]
-[2026-11-20 00:35:43.438]: Info: Color coding: SDR (Rec. 709)
-[2026-11-20 00:35:43.438]: Info: Color depth: 10-bit
-[2026-11-20 00:35:43.438]: Info: Color range: JPEG
-[2026-11-20 00:35:43.439]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
-[2026-11-20 00:35:43.441]: Info: Streaming bitrate is 1000000
-[2026-11-20 00:35:43.482]: Info: 
-[2026-11-20 00:35:43.483]: Info: // Ignore any errors mentioned above, they are not relevant. //
-[2026-11-20 00:35:43.483]: Info: 
-[2026-11-20 00:35:43.483]: Info: Found H.264 encoder: h264_nvenc [nvenc]
-[2026-11-20 00:35:43.483]: Info: Found HEVC encoder: hevc_nvenc [nvenc]
-[2026-11-20 00:35:43.485]: Info: Starting system tray
-[2026-11-20 00:35:43.486]: Info: Adding avahi service ubuntu26tower
-[2026-11-20 00:35:43.494]: Info: Configuration UI available at [https://localhost:47990]
-[2026-11-20 00:35:43.657]: Info: System tray created
-[2026-11-20 00:35:43.657]: Info: Starting main loop
-[2026-11-20 00:35:44.342]: Info: Avahi service ubuntu26tower successfully established.
-[2026-11-20 00:35:47.516]: Info: Terminate handler called
-[2026-11-20 00:35:47.519]: Info: Main loop has exited
+[2026-12-03 17:10:26.750]: Info: Sunshine version: 2026.516.143833 commit: 14ffa6fdaa53f7b51512be2b3d24f3939695403c
+[2026-12-03 17:10:26.751]: Info: Package Publisher: LizardByte
+[2026-12-03 17:10:26.751]: Info: Publisher Website: https://app.lizardbyte.dev
+[2026-12-03 17:10:26.751]: Info: Get support: https://app.lizardbyte.dev/support
+[2026-12-03 17:10:26.751]: Info: config: 'output_name' = Virtual-1
+[2026-12-03 17:10:26.778]: Error: Failed to create session: 
+[2026-12-03 17:10:26.780]: Info: [wayland] Found display [wayland-1]
+[2026-12-03 17:10:26.780]: Info: [wayland] Found interface: zxdg_output_manager_v1(9) version 3
+[2026-12-03 17:10:26.780]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(32) version 3
+[2026-12-03 17:10:26.780]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(45) version 5
+[2026-12-03 17:10:26.780]: Info: [wayland] Found interface: wl_output(47) version 4
+[2026-12-03 17:10:26.780]: Info: [wayland] Resolution: 2560x1440
+[2026-12-03 17:10:26.780]: Info: [wayland] Offset: 0x0
+[2026-12-03 17:10:26.780]: Info: [wayland] Logical size: 2048x1152
+[2026-12-03 17:10:26.780]: Info: [wayland] Name: DP-3
+[2026-12-03 17:10:26.780]: Info: [wayland] Found monitor: Acer Technologies - ED273U P - DP-3
+[2026-12-03 17:10:26.780]: Info: [wlgrab] -------- Start of Wayland monitor list --------
+[2026-12-03 17:10:26.780]: Info: [wlgrab] Monitor 0 is DP-3: Acer Technologies - ED273U P - DP-3
+[2026-12-03 17:10:26.780]: Info: [wlgrab] --------- End of Wayland monitor list ---------
+[2026-12-03 17:10:26.812]: Info: // Testing for available encoders, this may generate errors. You can safely ignore those errors. //
+[2026-12-03 17:10:26.812]: Info: Trying encoder [nvenc]
+[2026-12-03 17:10:26.812]: Info: [misc] drop_elevated_privileges succeeded in dropping capabilities
+[2026-12-03 17:10:26.812]: Info: Screencasting with Wayland's protocol
+[2026-12-03 17:10:26.812]: Info: [wlgrab] Requested frame rate [60/1, approx. 60 fps]
+[2026-12-03 17:10:26.812]: Info: [wayland] Found display [wayland-1]
+[2026-12-03 17:10:26.813]: Info: [wayland] Found interface: zxdg_output_manager_v1(9) version 3
+[2026-12-03 17:10:26.813]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(32) version 3
+[2026-12-03 17:10:26.813]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(45) version 5
+[2026-12-03 17:10:26.813]: Info: [wayland] Found interface: wl_output(47) version 4
+[2026-12-03 17:10:26.813]: Info: [wayland] Resolution: 2560x1440
+[2026-12-03 17:10:26.813]: Info: [wayland] Offset: 0x0
+[2026-12-03 17:10:26.813]: Info: [wayland] Logical size: 2048x1152
+[2026-12-03 17:10:26.813]: Info: [wayland] Name: DP-3
+[2026-12-03 17:10:26.813]: Info: [wayland] Found monitor: Acer Technologies - ED273U P - DP-3
+[2026-12-03 17:10:26.813]: Info: [wlgrab] Selected monitor [Acer Technologies - ED273U P - DP-3] for streaming
+[2026-12-03 17:10:26.813]: Info: Creating encoder [h264_nvenc]
+[2026-12-03 17:10:26.813]: Info: Color coding: SDR (Rec. 601)
+[2026-12-03 17:10:26.813]: Info: Color depth: 8-bit
+[2026-12-03 17:10:26.813]: Info: Color range: JPEG
+[2026-12-03 17:10:26.828]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-03 17:10:26.972]: Info: Streaming bitrate is 1000000
+[2026-12-03 17:10:27.114]: Info: Creating encoder [hevc_nvenc]
+[2026-12-03 17:10:27.114]: Info: Color coding: SDR (Rec. 601)
+[2026-12-03 17:10:27.114]: Info: Color depth: 8-bit
+[2026-12-03 17:10:27.114]: Info: Color range: JPEG
+[2026-12-03 17:10:27.114]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-03 17:10:27.117]: Info: Streaming bitrate is 1000000
+[2026-12-03 17:10:27.158]: Info: Creating encoder [av1_nvenc]
+[2026-12-03 17:10:27.158]: Info: Color coding: SDR (Rec. 601)
+[2026-12-03 17:10:27.158]: Info: Color depth: 8-bit
+[2026-12-03 17:10:27.158]: Info: Color range: JPEG
+[2026-12-03 17:10:27.158]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-03 17:10:27.161]: Info: Streaming bitrate is 1000000
+[2026-12-03 17:10:27.167]: Warning: [av1_nvenc @ 0x5c5e2c07f7c0] Codec not supported
+[2026-12-03 17:10:27.167]: Error: [av1_nvenc @ 0x5c5e2c07f7c0] Provided device doesn't support required NVENC features
+[2026-12-03 17:10:27.168]: Error: Could not open codec [av1_nvenc]: Function not implemented
+[2026-12-03 17:10:27.169]: Info: Screencasting with Wayland's protocol
+[2026-12-03 17:10:27.169]: Info: [wlgrab] Requested frame rate [60/1, approx. 60 fps]
+[2026-12-03 17:10:27.169]: Info: [wayland] Found display [wayland-1]
+[2026-12-03 17:10:27.169]: Info: [wayland] Found interface: zxdg_output_manager_v1(9) version 3
+[2026-12-03 17:10:27.169]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(32) version 3
+[2026-12-03 17:10:27.169]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(45) version 5
+[2026-12-03 17:10:27.169]: Info: [wayland] Found interface: wl_output(47) version 4
+[2026-12-03 17:10:27.169]: Info: [wayland] Resolution: 2560x1440
+[2026-12-03 17:10:27.169]: Info: [wayland] Offset: 0x0
+[2026-12-03 17:10:27.169]: Info: [wayland] Logical size: 2048x1152
+[2026-12-03 17:10:27.169]: Info: [wayland] Name: DP-3
+[2026-12-03 17:10:27.169]: Info: [wayland] Found monitor: Acer Technologies - ED273U P - DP-3
+[2026-12-03 17:10:27.169]: Info: [wlgrab] Selected monitor [Acer Technologies - ED273U P - DP-3] for streaming
+[2026-12-03 17:10:27.169]: Info: Creating encoder [hevc_nvenc]
+[2026-12-03 17:10:27.169]: Info: Color coding: SDR (Rec. 709)
+[2026-12-03 17:10:27.169]: Info: Color depth: 10-bit
+[2026-12-03 17:10:27.169]: Info: Color range: JPEG
+[2026-12-03 17:10:27.169]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-03 17:10:27.172]: Info: Streaming bitrate is 1000000
+[2026-12-03 17:10:27.213]: Info: 
+[2026-12-03 17:10:27.213]: Info: // Ignore any errors mentioned above, they are not relevant. //
+[2026-12-03 17:10:27.213]: Info: 
+[2026-12-03 17:10:27.213]: Info: Found H.264 encoder: h264_nvenc [nvenc]
+[2026-12-03 17:10:27.213]: Info: Found HEVC encoder: hevc_nvenc [nvenc]
+[2026-12-03 17:10:27.216]: Info: Starting system tray
+[2026-12-03 17:10:27.217]: Info: Adding avahi service ubuntu26tower
+[2026-12-03 17:10:27.220]: Info: Configuration UI available at [https://localhost:47990]
+[2026-12-03 17:10:27.253]: Info: System tray created
+[2026-12-03 17:10:27.253]: Info: Starting main loop
+[2026-12-03 17:10:28.123]: Info: Avahi service ubuntu26tower successfully established.
+[2026-12-03 17:10:31.373]: Info: // Testing for available encoders, this may generate errors. You can safely ignore those errors. //
+[2026-12-03 17:10:31.373]: Info: Trying encoder [nvenc]
+[2026-12-03 17:10:31.373]: Info: Screencasting with Wayland's protocol
+[2026-12-03 17:10:31.373]: Info: [wlgrab] Requested frame rate [60/1, approx. 60 fps]
+[2026-12-03 17:10:31.373]: Info: [wayland] Found display [wayland-1]
+[2026-12-03 17:10:31.373]: Info: [wayland] Found interface: zxdg_output_manager_v1(9) version 3
+[2026-12-03 17:10:31.373]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(32) version 3
+[2026-12-03 17:10:31.373]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(45) version 5
+[2026-12-03 17:10:31.373]: Info: [wayland] Found interface: wl_output(47) version 4
+[2026-12-03 17:10:31.373]: Info: [wayland] Resolution: 2560x1440
+[2026-12-03 17:10:31.373]: Info: [wayland] Offset: 0x0
+[2026-12-03 17:10:31.373]: Info: [wayland] Logical size: 2048x1152
+[2026-12-03 17:10:31.373]: Info: [wayland] Name: DP-3
+[2026-12-03 17:10:31.373]: Info: [wayland] Found monitor: Acer Technologies - ED273U P - DP-3
+[2026-12-03 17:10:31.373]: Info: [wlgrab] Selected monitor [Acer Technologies - ED273U P - DP-3] for streaming
+[2026-12-03 17:10:31.373]: Info: Creating encoder [h264_nvenc]
+[2026-12-03 17:10:31.373]: Info: Color coding: SDR (Rec. 601)
+[2026-12-03 17:10:31.373]: Info: Color depth: 8-bit
+[2026-12-03 17:10:31.373]: Info: Color range: JPEG
+[2026-12-03 17:10:31.374]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-03 17:10:31.404]: Info: Streaming bitrate is 1000000
+[2026-12-03 17:10:31.446]: Info: Creating encoder [hevc_nvenc]
+[2026-12-03 17:10:31.446]: Info: Color coding: SDR (Rec. 601)
+[2026-12-03 17:10:31.446]: Info: Color depth: 8-bit
+[2026-12-03 17:10:31.446]: Info: Color range: JPEG
+[2026-12-03 17:10:31.447]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-03 17:10:31.449]: Info: Streaming bitrate is 1000000
+[2026-12-03 17:10:31.489]: Info: Creating encoder [av1_nvenc]
+[2026-12-03 17:10:31.489]: Info: Color coding: SDR (Rec. 601)
+[2026-12-03 17:10:31.489]: Info: Color depth: 8-bit
+[2026-12-03 17:10:31.489]: Info: Color range: JPEG
+[2026-12-03 17:10:31.490]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-03 17:10:31.492]: Info: Streaming bitrate is 1000000
+[2026-12-03 17:10:31.498]: Warning: [av1_nvenc @ 0x7ce828410540] Codec not supported
+[2026-12-03 17:10:31.499]: Error: [av1_nvenc @ 0x7ce828410540] Provided device doesn't support required NVENC features
+[2026-12-03 17:10:31.500]: Error: Could not open codec [av1_nvenc]: Function not implemented
+[2026-12-03 17:10:31.501]: Info: Screencasting with Wayland's protocol
+[2026-12-03 17:10:31.501]: Info: [wlgrab] Requested frame rate [60/1, approx. 60 fps]
+[2026-12-03 17:10:31.501]: Info: [wayland] Found display [wayland-1]
+[2026-12-03 17:10:31.501]: Info: [wayland] Found interface: zxdg_output_manager_v1(9) version 3
+[2026-12-03 17:10:31.501]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(32) version 3
+[2026-12-03 17:10:31.501]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(45) version 5
+[2026-12-03 17:10:31.501]: Info: [wayland] Found interface: wl_output(47) version 4
+[2026-12-03 17:10:31.501]: Info: [wayland] Resolution: 2560x1440
+[2026-12-03 17:10:31.501]: Info: [wayland] Offset: 0x0
+[2026-12-03 17:10:31.501]: Info: [wayland] Logical size: 2048x1152
+[2026-12-03 17:10:31.501]: Info: [wayland] Name: DP-3
+[2026-12-03 17:10:31.501]: Info: [wayland] Found monitor: Acer Technologies - ED273U P - DP-3
+[2026-12-03 17:10:31.501]: Info: [wlgrab] Selected monitor [Acer Technologies - ED273U P - DP-3] for streaming
+[2026-12-03 17:10:31.501]: Info: Creating encoder [hevc_nvenc]
+[2026-12-03 17:10:31.501]: Info: Color coding: SDR (Rec. 709)
+[2026-12-03 17:10:31.501]: Info: Color depth: 10-bit
+[2026-12-03 17:10:31.501]: Info: Color range: JPEG
+[2026-12-03 17:10:31.501]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-03 17:10:31.503]: Info: Streaming bitrate is 1000000
+[2026-12-03 17:10:31.544]: Info: 
+[2026-12-03 17:10:31.544]: Info: // Ignore any errors mentioned above, they are not relevant. //
+[2026-12-03 17:10:31.544]: Info: 
+[2026-12-03 17:10:31.544]: Info: Found H.264 encoder: h264_nvenc [nvenc]
+[2026-12-03 17:10:31.544]: Info: Found HEVC encoder: hevc_nvenc [nvenc]
+[2026-12-03 17:10:31.544]: Info: Executing [Desktop]
+[2026-12-03 17:10:31.630]: Info: New streaming session started [active sessions: 1]
+[2026-12-03 17:10:31.725]: Info: CLIENT CONNECTED
+[2026-12-03 17:10:31.731]: Info: [wayland] Found display [wayland-1]
+[2026-12-03 17:10:31.912]: Info: [wayland] Found interface: zxdg_output_manager_v1(9) version 3
+[2026-12-03 17:10:31.912]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(32) version 3
+[2026-12-03 17:10:31.912]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(45) version 5
+[2026-12-03 17:10:31.912]: Info: [wayland] Found interface: wl_output(47) version 4
+[2026-12-03 17:10:31.912]: Info: [wayland] Resolution: 2560x1440
+[2026-12-03 17:10:31.912]: Info: [wayland] Offset: 0x0
+[2026-12-03 17:10:31.912]: Info: [wayland] Logical size: 2048x1152
+[2026-12-03 17:10:31.912]: Info: [wayland] Name: DP-3
+[2026-12-03 17:10:31.912]: Info: [wayland] Found monitor: Acer Technologies - ED273U P - DP-3
+[2026-12-03 17:10:31.912]: Info: [wlgrab] -------- Start of Wayland monitor list --------
+[2026-12-03 17:10:31.912]: Info: [wlgrab] Monitor 0 is DP-3: Acer Technologies - ED273U P - DP-3
+[2026-12-03 17:10:31.912]: Info: [wlgrab] --------- End of Wayland monitor list ---------
+[2026-12-03 17:10:31.912]: Info: Screencasting with Wayland's protocol
+[2026-12-03 17:10:31.912]: Info: [wlgrab] Requested frame rate [30fps]
+[2026-12-03 17:10:31.912]: Info: [wayland] Found display [wayland-1]
+[2026-12-03 17:10:31.912]: Info: [wayland] Found interface: zxdg_output_manager_v1(9) version 3
+[2026-12-03 17:10:31.912]: Info: [wayland] Found interface: zwlr_screencopy_manager_v1(32) version 3
+[2026-12-03 17:10:31.912]: Info: [wayland] Found interface: zwp_linux_dmabuf_v1(45) version 5
+[2026-12-03 17:10:31.912]: Info: [wayland] Found interface: wl_output(47) version 4
+[2026-12-03 17:10:31.913]: Info: [wayland] Resolution: 2560x1440
+[2026-12-03 17:10:31.913]: Info: [wayland] Offset: 0x0
+[2026-12-03 17:10:31.913]: Info: [wayland] Logical size: 2048x1152
+[2026-12-03 17:10:31.913]: Info: [wayland] Name: DP-3
+[2026-12-03 17:10:31.913]: Info: [wayland] Found monitor: Acer Technologies - ED273U P - DP-3
+[2026-12-03 17:10:31.913]: Info: [wlgrab] Selected monitor [Acer Technologies - ED273U P - DP-3] for streaming
+[2026-12-03 17:10:31.913]: Info: Creating encoder [hevc_nvenc]
+[2026-12-03 17:10:31.913]: Info: Color coding: SDR (Rec. 601)
+[2026-12-03 17:10:31.913]: Info: Color depth: 10-bit
+[2026-12-03 17:10:31.913]: Info: Color range: MPEG
+[2026-12-03 17:10:31.914]: Warning: EGL: context priority set to HIGH but CAP_SYS_NICE capability is missing
+[2026-12-03 17:10:31.952]: Info: Streaming bitrate is 7308000
+[2026-12-03 17:10:31.983]: Info: Minimum FPS target set to ~15fps (66.6667ms)
+[2026-12-03 17:10:32.179]: Info: Found default monitor by name: alsa_output.usb-Focusrite_Scarlett_Solo_USB_Y79F7T40853ABE-00.Direct__Direct__sink.monitor
+[2026-12-03 17:10:32.470]: Info: Opus initialized: 48 kHz, 2 channels, 96 kbps (total), LOWDELAY
+[2026-12-03 17:10:45.631]: Info: CLIENT DISCONNECTED
+[2026-12-03 19:02:32.733]: Info: Terminate handler called
+[2026-12-03 19:02:32.737]: Error: Couldn't accept incoming connections: Operation canceled
+[2026-12-03 19:02:32.737]: Info: Main loop has exited

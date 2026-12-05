@@ -2,17 +2,17 @@
 -- ~/.config/matugen/templates/neovim.lua
 local colors = {
   bg                     = "NONE", -- Transparent für den Hauptcode
-  fg                     = "#e1e2e8",
-  cursor                 = "#a3c9fe",
-  primary                = "#a3c9fe",
-  secondary              = "#bcc7db",
-  tertiary               = "#d9bde3",
+  fg                     = "#e4e2e5",
+  cursor                 = "#b7c6eb",
+  primary                = "#b7c6eb",
+  secondary              = "#c1c6d6",
+  tertiary               = "#e3badb",
   error                  = "#ffb4ab",
   
   -- Neuer Farbton für Menüs, Popups & Leisten (höherer Kontrast/andere Stufe)
-  surface_container_high = "#272a2f",
-  surface_variant        = "#43474e",
-  on_surface_var         = "#c3c6cf",
+  surface_container_high = "#292a2c",
+  surface_variant        = "#44474d",
+  on_surface_var         = "#c5c6ce",
 }
 
 local hl = vim.api.nvim_set_hl
