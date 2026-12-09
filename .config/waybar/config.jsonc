@@ -9,7 +9,7 @@
   "margin-left": 10,
   "margin-top": -10,
   "modules-left": [],
-  "modules-center": ["custom/media", "custom/config", "custom/drun", "custom/sunshine","custom/weather","custom/wallpaper", "clock", "memory", "custom/cputemp", "network", "pulseaudio", "custom/mount", "custom/hdr" , "custom/power"],
+  "modules-center": ["custom/media", "custom/config", "custom/drun", "custom/weather", "custom/wallpaper", "clock", "custom/sunshine", "memory", "custom/cputemp", "network", "pulseaudio", "custom/mount", "custom/hdr" , "custom/power"],
 
 /* removed custom/swayidle */
 
