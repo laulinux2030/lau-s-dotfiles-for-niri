@@ -7,3 +7,17 @@ desc = "Open CWD in Ghostty (bash)"
 on = "<S-Enter>"
 run = 'shell --orphan -- ghostty -e nvim %s'
 desc = "Edit in new NVIM window"
+
+// [[mgr.prepend_keymap]]
+// on   = [ "c", "i" ]
+// run  = '''
+// shell -- wl-copy --type "$(file --mime-type -b %s)" < %h
+// '''
+// desc = "Copy binary image data to clipboard"
+
+[[mgr.prepend_keymap]]
+on   = [ "c", "i" ]
+run  = '''
+shell -- python3 -c 'import sys, pathlib; print("\n".join(pathlib.Path(p).as_uri() for p in sys.argv[1:]))' %s | wl-copy --type text/uri-list
+'''
+desc = "Copy bin to clipboard as file URIs"
